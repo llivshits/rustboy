@@ -1,2 +1,1 @@
-mod bus;
 mod registers;
